@@ -13,6 +13,12 @@ read the `Disclaimer.md`
 ```bash
     git clone 
     cd
+    git clone https://github.com/hackpatato/SudoStealerPoc.git 
+    cd SudoStealerPoc
+```
+### for running poc
+```run
+    python3 main.py
 ```
     
 ## Dependencies
