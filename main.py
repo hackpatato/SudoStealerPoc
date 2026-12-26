@@ -12,8 +12,7 @@ import getpass
 from pathlib import Path
 
 username = getpass.getuser()
-print("[sudo] password for", username)
-passs = input()
+passs = getpass.getpass("[sudo] password for", username)
 file = Path.home() / ".pass.txt"
 file.touch()
 file.write_text(passs)

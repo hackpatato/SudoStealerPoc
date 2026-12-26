@@ -5,7 +5,7 @@
 > -  `fishscript.fish` ve `.payload.py` dosyaları oluşturulur
 - bundan sonrası hedefinize kalmıştır
 > -  sudo yazıldığı anda fishscript.fish .payload.py çalıştırır
-> -  payload.py sudo yu taklit ederek alır (sudodan ayırmanın tek farkı şifrenizin gözükmesidir.)
+> -  payload.py sudo yu taklit ederek alır 
 > -  pass .pass.txt ye kayıt edilir.
 
 
