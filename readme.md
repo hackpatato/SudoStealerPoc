@@ -1,6 +1,6 @@
 # Sudo Stealer Poc
 
-Sudo Stealer PoC is a post-exploitation tool. the method is used T1056.002 MITRE ATT&CK.
+Sudo Stealer PoC is a post-exploitation tool. the method is used T1546.004 – Unix Shell Configuration Modification MITRE ATT&CK.
 ## Legal Disclaimer
 read the `Disclaimer.md`
 
